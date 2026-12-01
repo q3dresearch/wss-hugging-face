@@ -1,0 +1,2 @@
+source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
+hf.datasets.newest,https://huggingface.co/api/datasets?sort=createdAt&direction=-1&limit=1000&expand[]=downloads&expand[]=likes&expand[]=createdAt&expand[]=tags,2026-12-01T11:12:20Z,200,application/json,321426,7a7b7ac3689afb22b2c544aaf4a4ff8dfe852911f1d2db738cfdd36162b8705e,"W/""4e792-YEJlvV5i8CikqqlWogFGPYshVFc""",,changed,raw/hf.datasets.newest/2026/12/20261201T111220Z-7a7b7ac3689a.json.gz,,
