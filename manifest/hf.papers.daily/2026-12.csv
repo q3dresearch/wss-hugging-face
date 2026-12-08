@@ -1,2 +1,3 @@
 source_id,url,fetched_at,http_status,content_type,content_length,content_sha256,etag,last_modified,outcome,raw_ref,reason,warnings
 hf.papers.daily,https://huggingface.co/api/daily_papers?limit=100,2026-12-01T11:12:22Z,200,application/json,637779,bc62190e88c885bdadf3008820b324f938f4bb0bfa293340765ff8f84ca866a1,"W/""9bb53-C6s3fd5mJ06tzSUAn26ZUa9rWSM""",,changed,raw/hf.papers.daily/2026/12/20261201T111222Z-bc62190e88c8.json.gz,,
+hf.papers.daily,https://huggingface.co/api/daily_papers?limit=100,2026-12-08T07:52:21Z,200,application/json,574733,08736f1b069341d341f57d12c06cdbf7784ce1c79469599a23dec86c91d1ad80,"W/""8c50d-HptDTMMeM4+JXQ6EOboeINsM5HQ""",,changed,raw/hf.papers.daily/2026/12/20261208T075221Z-08736f1b0693.json.gz,,
