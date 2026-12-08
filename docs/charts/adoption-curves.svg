@@ -18,22 +18,23 @@
 <line x1="64.0" y1="164.4" x2="752.0" y2="164.4" stroke="#e1e0d9" stroke-width="1"/>
 <text x="56.0" y="167.9" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#898781" text-anchor="end" font-weight="normal" style="font-variant-numeric: tabular-nums;">100M</text>
 <text x="64.0" y="470.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#898781" text-anchor="start" font-weight="normal" style="font-variant-numeric: tabular-nums;">2026-08</text>
-<text x="79.0" y="470.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#898781" text-anchor="start" font-weight="normal" style="font-variant-numeric: tabular-nums;">2026-09</text>
-<text x="333.2" y="470.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#898781" text-anchor="start" font-weight="normal" style="font-variant-numeric: tabular-nums;">2026-10</text>
-<text x="542.6" y="470.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#898781" text-anchor="start" font-weight="normal" style="font-variant-numeric: tabular-nums;">2026-11</text>
-<text x="752.0" y="470.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#898781" text-anchor="start" font-weight="normal" style="font-variant-numeric: tabular-nums;">2026-12</text>
+<text x="77.9" y="470.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#898781" text-anchor="start" font-weight="normal" style="font-variant-numeric: tabular-nums;">2026-09</text>
+<text x="314.2" y="470.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#898781" text-anchor="start" font-weight="normal" style="font-variant-numeric: tabular-nums;">2026-10</text>
+<text x="508.8" y="470.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#898781" text-anchor="start" font-weight="normal" style="font-variant-numeric: tabular-nums;">2026-11</text>
+<text x="703.4" y="470.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#898781" text-anchor="start" font-weight="normal" style="font-variant-numeric: tabular-nums;">2026-12</text>
 <line x1="64.0" y1="452.0" x2="752.0" y2="452.0" stroke="#c3c2b7" stroke-width="1"/>
-<polyline points="64.0,298.8 79.0,298.4 86.4,299.7 93.9,299.5 101.4,298.8 116.3,299.4 123.8,298.8" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="752.0" cy="160.0" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
-<polyline points="64.0,340.8 79.0,334.9 86.4,334.9 93.9,320.9 101.4,316.7 116.3,316.4 123.8,315.6" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="752.0" cy="181.1" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
-<polyline points="64.0,173.6 79.0,173.3 86.4,174.4 93.9,173.4 101.4,173.1 116.3,173.9 123.8,173.4" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="752.0" cy="205.0" r="5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
-<polyline points="64.0,106.3 79.0,105.9 86.4,107.1 93.9,106.3 101.4,106.0 116.3,106.9 123.8,106.4" fill="none" stroke="#eda100" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="752.0" cy="135.6" r="5" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
-<text x="764.0" y="139.1" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="600" style="">all-MiniLM-L6-v2  158.8M</text>
-<text x="764.0" y="163.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="600" style="">whisperkit-coreml  107.3M</text>
-<text x="764.0" y="184.6" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="600" style="">chronos-2  76.6M</text>
-<text x="764.0" y="208.5" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="600" style="">ms-marco-MiniLM-L6-v2  52.2M</text>
+<polyline points="64.0,298.8 77.9,298.4 84.8,299.7 91.8,299.5 98.7,298.8 112.6,299.4 119.6,298.8" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="752.0" cy="161.4" r="5" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"/>
+<polyline points="64.0,340.8 77.9,334.9 84.8,334.9 91.8,320.9 98.7,316.7 112.6,316.4 119.6,315.6" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="752.0" cy="164.5" r="5" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"/>
+<polyline points="64.0,173.6 77.9,173.3 84.8,174.4 91.8,173.4 98.7,173.1 112.6,173.9 119.6,173.4" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="752.0" cy="207.1" r="5" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"/>
+<polyline points="64.0,106.3 77.9,105.9 84.8,107.1 91.8,106.3 98.7,106.0 112.6,106.9 119.6,106.4" fill="none" stroke="#eda100" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="752.0" cy="138.4" r="5" fill="#eda100" stroke="#fcfcfb" stroke-width="2"/>
+<text x="764.0" y="141.9" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="600" style="">all-MiniLM-L6-v2  151.6M</text>
+<text x="764.0" y="164.9" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="600" style="">whisperkit-coreml  104.9M</text>
+<line x1="759.0" y1="164.5" x2="762.0" y2="171.9" stroke="#c3c2b7" stroke-width="1"/>
+<text x="764.0" y="178.9" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="600" style="">chronos-2  99.9M</text>
+<text x="764.0" y="210.6" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#0b0b0b" text-anchor="start" font-weight="600" style="">ms-marco-MiniLM-L6-v2  50.5M</text>
 <text x="24.0" y="490.0" font-family='system-ui, -apple-system, "Segoe UI", sans-serif' font-size="10" fill="#898781" text-anchor="start" font-weight="normal" style="">source: wss-hugging-face · hf.models.text-generation · CC-BY-4.0</text>
 </svg>
